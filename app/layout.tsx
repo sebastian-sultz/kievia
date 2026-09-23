@@ -13,13 +13,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Kievia — Something Extraordinary Is In Motion",
+  title: "Kievia — Something Thoughtful Is Taking Shape",
   description:
-    "Official launch portal for Kievia. A next-generation platform engineered for intelligence, speed, and sensory beauty. Join the VIP priority waitlist.",
-  keywords: ["Kievia", "Kievia.com", "upcoming platform", "VIP access", "technology"],
+    "Official upcoming page for Kievia (kievia.com). We are crafting a new standard in digital design and experience.",
+  keywords: ["Kievia", "kievia.com", "upcoming", "design", "technology"],
   openGraph: {
-    title: "Kievia — Something Extraordinary Is In Motion",
-    description: "Official launch portal for Kievia. Reserve your early access VIP pass.",
+    title: "Kievia — Coming Soon",
+    description: "Official upcoming page for Kievia. Stay tuned.",
     type: "website",
   },
 };
@@ -30,11 +30,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} dark h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col bg-[#030712] text-slate-100 selection:bg-purple-500/30 selection:text-white">
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+      <body className="min-h-full flex flex-col bg-[#fbfbfd] text-zinc-900 selection:bg-zinc-900 selection:text-white">
         {children}
       </body>
     </html>
